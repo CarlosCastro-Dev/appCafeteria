@@ -1,0 +1,32 @@
+<resources>
+    <!--Texto App-->
+    <string name="app_name">appCafeteriaMejorada</string>
+    <string name="cabecera_carta">Nuestra carta</string>
+    <string name="txtBoton">Ver</string>
+    <string name="txtBotonMas">+</string>
+    <string name="prod1">Café con leche - 1,50€</string>
+    <string name="prod2">Capuchino - 2,00€</string>
+    <string name="prod3">Chocolate caliente - 2,20€</string>
+    <string name="prod4">Té verde - 1,40€</string>
+    <string name="nombrePorDefecto">Producto</string>
+    <string name="precioPorDefecto">Precio base: 0.00€</string>
+    <string name="tam">Tamaño</string>
+    <string name="peque">Pequeño</string>
+    <string name="med">Mediano (+0,30)</string>
+    <string name="gr">Grande (+0.60)</string>
+    <string name="txtCb">Extra de nata (+0,50)</string>
+    <string name="txtSw">Para llevar</string>
+    <string name="txtSb">Azucar: 0 sobres</string>
+    <string name="txtBotonAñadir">Añadir al pedido</string>
+    <string name="txtBotonVolver">Volver a la carta</string>
+    <string name="txtHint">Tu nombre</string>
+    <string name="txtDesImg">Oferta</string>
+    <string name="txtAgitar">Agita el movil para vaciar el pedido</string>
+    <string name="txtContUnits">Unidades: 0</string>
+    <!--Texto menú-->
+    <string name="txtVaciar">Vaciar pedido</string>
+    <string name="txtAcercaDe">Acerca de</string>
+    <string name="txtLlamada">Llamar a la cafeteria</string>
+
+
+</resources>

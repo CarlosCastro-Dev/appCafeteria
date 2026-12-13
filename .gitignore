@@ -1,16 +1,2 @@
-# Gradle
-.gradle/
-build/
-**/build/
-
-# Android Studio
-.idea/
 *.iml
 local.properties
-
-# Kotlin
-.kotlin/
-
-# Archivos temporales
-*.tmp
-*.log
